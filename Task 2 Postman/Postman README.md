@@ -10,10 +10,8 @@ A Postman collection for testing the Open Charge Map API.
 ## Setup
 
 1. Set Collection variable base_url to `https://api.openchargemap.io/v3/`
-    
-2. Make sure the environment is selected before sending any requests.
-    
-3. The API key is already included in the request params.
+        
+2. The API key is already included in the request params.
     
 
 ## Running the tests
